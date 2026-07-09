@@ -1,0 +1,16 @@
+# Changelog
+All notable changes to this project will be documented in this file.
+
+---
+
+# [1.0.0] - 2026-07-09
+
+## ADDED
+- **Main Page Interface**: Created the main entry point (`index.html`) featuring the Hero Section, Core Values, and the Project Catalog Grid.
+- **Dynamic Routing System**: Built a URL parameter-based routing system via `project.html` and `detail.js` to dynamically generate detail pages for each application without redundant HTML files.
+- **Centralized Database**: Added `data.js` to serve as a centralized application content management array for easier long-term maintenance.
+- **Direct Download Functionality**: Added interactive download buttons specifically for the Windows platform, integrated directly with GitHub release assets.
+
+## CHANGED
+- **Visual Theme Application**: Implemented a pure black theme (`#000000`) with VS Code-style typography utilizing Poppins and Monospace fonts, along with Estuary Interactive's brand color gradient accent.
+- **Image Optimization**: Applied CSS `filter: invert(1) brightness(200%)` to the `.project-logo` and `.detail-logo` classes to dynamically ensure originally black logos display cleanly on the dark background.

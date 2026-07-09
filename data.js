@@ -1,0 +1,33 @@
+// data.js
+const projects = [
+    {
+        id: "chess",
+        name: "Ciptacode Chess Tournament Manager",
+        logo: "logo-chess.png", 
+        description: "Desktop application for managing chess tournaments using Swiss and Single Elimination systems.",
+        longDescription: "This application is specifically designed to help chess tournament organizers manage participants, automatically generate pairings (Swiss System), record match results, and calculate final standings without the hassle of manual calculations. It is lightweight and works 100% offline.",
+        tech: "Python • CustomTkinter",
+        repo: "https://github.com/SmartField45/Ciptacode-Chess-Tournament",
+        downloadLink: "https://github.com/SmartField45/Ciptacode-Chess-Tournament/releases/download/v1.2.1/CiptacodeChessTournamentManager_Setup.exe"
+    },
+    {
+        id: "qrcode",
+        name: "Ciptacode QR Code Generator",
+        logo: "logo-qr.png", 
+        description: "A multifunctional web application to interactively generate QR Codes.",
+        longDescription: "A versatile app for creating QR codes from various types of data (text, URLs, Wi-Fi, contacts, WhatsApp). It features visual customization options, allowing you to change colors and download the results in high resolution.",
+        tech: "Python • Flet • Streamlit",
+        repo: "https://github.com/SmartField45/Ciptacode-QR-Code-Generator",
+        downloadLink: "https://github.com/SmartField45/Ciptacode-QR-Code-Generator/releases/download/v1.0.0/CiptacodeQRGenerator_Setup.exe"
+    },
+    {
+        id: "ytdownloader",
+        name: "Ciptacode Video Downloader",
+        logo: "logo-video.png", 
+        description: "A clean, ad-free, and open-source YouTube video downloader.",
+        longDescription: "Tired of downloaders full of pop-up ads? This desktop application uses the super-fast yt-dlp engine to download YouTube videos or extract their audio (MP3) in the highest available quality. 100% free of bloatware.",
+        tech: "Python • CustomTkinter • yt-dlp",
+        repo: "https://github.com/SmartField45/Ciptacode-Video-Downloader",
+        downloadLink: "https://github.com/SmartField45/Ciptacode-Video-Downloader/releases/download/v1.0.1/CiptacodeVideoDownloader_Setup.exe"
+    }
+];
