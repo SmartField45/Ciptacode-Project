@@ -28,6 +28,6 @@ const projects = [
         longDescription: "Tired of downloaders full of pop-up ads? This desktop application uses the super-fast yt-dlp engine to download YouTube videos or extract their audio (MP3) in the highest available quality. 100% free of bloatware.",
         tech: "Python • CustomTkinter • yt-dlp",
         repo: "https://github.com/SmartField45/Ciptacode-Video-Downloader",
-        downloadLink: "https://github.com/SmartField45/Ciptacode-Video-Downloader/releases/download/v1.0.1/CiptacodeVideoDownloader_Setup.exe"
+        downloadLink: "https://github.com/SmartField45/Ciptacode-Video-Downloader/releases/download/v1.1.0/CiptacodeVideoDownloader_Setup.exe"
     }
 ];

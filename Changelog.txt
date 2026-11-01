@@ -14,3 +14,8 @@ All notable changes to this project will be documented in this file.
 ## CHANGED
 - **Visual Theme Application**: Implemented a pure black theme (`#000000`) with VS Code-style typography utilizing Poppins and Monospace fonts, along with Estuary Interactive's brand color gradient accent.
 - **Image Optimization**: Applied CSS `filter: invert(1) brightness(200%)` to the `.project-logo` and `.detail-logo` classes to dynamically ensure originally black logos display cleanly on the dark background.
+
+# [1.0.1] - 2026-11-01
+
+## ADDED
+- Ciptacode Video Downloader Latest Version (v1.1.0)
