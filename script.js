@@ -5,7 +5,7 @@ projects.forEach(project => {
     card.className = 'card';
 
     card.innerHTML = `
-        <img src="${project.logo}" alt="${project.name} Logo" class="project-logo">
+        <img src="${project.logo}" alt="${project.name} Logo" class="project-logo" ${project.noInvert ? 'style="filter: none;"' : ''}>
         <h3>${project.name}</h3>
         <p>${project.description}</p>
         <div class="tech-stack">${project.tech}</div>

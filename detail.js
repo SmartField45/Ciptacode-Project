@@ -10,7 +10,7 @@ if (appData) {
 
     detailContent.innerHTML = `
         <div class="detail-header">
-            <img src="${appData.logo}" alt="${appData.name} Logo" class="detail-logo">
+            <img src="${appData.logo}" alt="${appData.name} Logo" class="detail-logo" ${appData.noInvert ? 'style="filter: none;"' : ''}>
             <div class="detail-title-area">
                 <h1>${appData.name}</h1>
                 <div class="tech-stack-large">${appData.tech}</div>

@@ -34,6 +34,7 @@ const projects = [
         id: "camera",
         name: "Ciptacode Camera Effect Studio",
         logo: "logo-camera.png",
+        noInvert: true,
         description: "Real-time AI webcam studio with Sandevistan trails, Air Canvas, Invisibility Cloak, and touchless controls.",
         longDescription: "Transform your standard webcam into an interactive AI-powered visual effects studio. Built with YOLO11 segmentation and pose estimation, it features real-time Sandevistan neon trails, hand-seal Fade Out transitions, Invisibility Cloak, Manga & Matrix filters, Air Canvas live annotations, persistent image overlays, touchless cursor control, and direct OBS Virtual Camera output—processed 100% locally and offline.",
         tech: "Python • CustomTkinter • OpenCV • YOLO11",
