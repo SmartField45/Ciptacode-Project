@@ -19,3 +19,9 @@ All notable changes to this project will be documented in this file.
 
 ## ADDED
 - Ciptacode Video Downloader Latest Version (v1.1.0)
+
+# [1.0.2] - 2026-12-06
+
+## ADDED
+- **New Application**: Added **Ciptacode Camera Effect Studio (v1.0.0)** to the project catalog (`data.js`) with direct Windows installer download and GitHub repository links.
+- **Interactive App Selector & Filter**: Added category filter tabs (`All`, `Desktop`, `Web / Tool`) and live search input in `index.html` (`script.js`), plus a quick app switcher dropdown on `project.html` (`detail.js`).
